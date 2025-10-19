@@ -1,0 +1,9 @@
+# Ignore virtual environments
+venv/
+__pycache__/
+
+# Ignore sensitive files
+.env
+
+# Ignore outputs
+outputs/
